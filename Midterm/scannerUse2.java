@@ -9,6 +9,7 @@ public class scannerUse2 {
 
         System.out.println("First Name: ");
         String name = st.next();
+        
 
         System.out.println("Last Name: ");
         String lname = st.next();
@@ -18,6 +19,7 @@ public class scannerUse2 {
 
         System.out.println("Age of Student: ");
         int age = st.nextInt();
+        st.close();
     }
     
 }

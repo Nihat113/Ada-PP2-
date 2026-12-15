@@ -34,14 +34,6 @@ public class Person{
 
     public static void main(String[] args) {
         Person p1 = new Person("Nihat", 20);
-        UniversityMember s1 = new UniversityMember("Faiq", 23, 123, 3.8);
-        UniversityMember s2 = new UniversityMember("Salam", 25, 124, 3.1);
-
-        s1.updateGpa(3.2);
-        System.out.println("Yeni gpa: " + s1.getGpa());
-        s1.updateGpa(3.4, "Salamm");
-        s1.getGpa();
-        System.out.println("Yeni gpa: " + s1.getGpa());
 
     }
 

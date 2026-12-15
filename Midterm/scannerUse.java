@@ -18,6 +18,8 @@ public class scannerUse {
         System.out.print("ID of Student: ");
         int id = st.nextInt();
 
+        st.close();
+
         System.out.println("\n===== STUDENT INFORMATION =====");
         System.out.println("Name: " + name);
         System.out.println("Age: " + age);
