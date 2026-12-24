@@ -1,0 +1,5 @@
+Study Java,3,2
+Do homework,1,1
+Prepare presentation,5,4
+Read a book,2,2
+Finish project,4,3
